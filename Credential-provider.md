@@ -7,5 +7,6 @@ The connector uses a custom way to provide credentials for the connection:
 If configuration is given inside the connector using the configurations:
 * s3.accessKey
 * s3.secretkey
+
 it will use them with a custom provider for the connection based on the class BasicAWSCredentials from the package com.amazonaws.auth (https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/auth/BasicAWSCredentials.html)
 otherwise it will use the default provider chain.
